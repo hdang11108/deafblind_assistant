@@ -5,7 +5,7 @@
 ## How to Run
 1. Download or clone this repository to your computer:
    ```bash
-   git clone [https://github.com/hdang11108/deafblind_assistant.git](https://github.com/hdang11108/deafblind_assistant.git)
+   git clone https://github.com/hdang11108/deafblind_assistant.git
    ```
 2. Open the project folder in **Android Studio**.
 3. Wait for Gradle to sync and download the required dependencies.
