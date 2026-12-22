@@ -1,2 +1,2 @@
 # deafblind_assistant
-Ứng dụng Android hỗ trợ người câm điếc và người mù bằng Deep Learning
+Demo videos: https://drive.google.com/drive/folders/1-3-sTSE2kqWYX9PrwFX_J4F9bxMWicSe
